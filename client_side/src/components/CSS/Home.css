@@ -1,0 +1,58 @@
+body {
+    height: 80vh;
+}
+
+.homePage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.homePage h1 {
+    font-size: 70px;
+    color: white;
+    stroke: 2px black;
+    -webkit-text-stroke: 1px black;
+}
+
+.context {
+    display: flex;
+    gap: 10px;
+    font-size: 22px;
+}
+
+.context a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.context div {
+    box-sizing: border-box;
+    width: 190px;
+    height: 254px;
+    background: rgba(217, 217, 217, 0.58);
+    border: 1px solid white;
+    box-shadow: 12px 17px 51px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(6px);
+    border-radius: 17px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    font-weight: bolder;
+    color: black;
+}
+
+.context div:hover {
+    border: 1px solid black;
+    transform: scale(1.05);
+}
+
+.context div:active {
+    transform: scale(0.95) rotateZ(1.7deg);
+}
